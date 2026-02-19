@@ -24,5 +24,17 @@ namespace ISRPOLab2Task3
         {
             InitializeComponent();
         }
+
+        private void NextWindowButton_Click(object sender, RoutedEventArgs e)
+        {
+            NewWindow window = new NewWindow();
+            window.Show();
+            this.Close();
+        }
+
+        private void TextBlock_MouseDown(object sender, MouseButtonEventArgs e)
+        {
+            MessageBox.Show("Клик по полю ввода!");
+        }
     }
 }

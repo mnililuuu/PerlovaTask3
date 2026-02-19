@@ -21,7 +21,8 @@
             <TextBlock Text="Введите текст" 
                        TextAlignment="Center" 
                        VerticalAlignment="Center"
-                       Foreground="#FF5B5B5B"/>
+                       Foreground="#FF5B5B5B"
+                       MouseDown="TextBlock_MouseDown"/>
         </Border>
 
         <Button Grid.Row="1"
@@ -30,6 +31,7 @@
                 Height="30"
                 Foreground="White"
                 FontWeight="Bold"
-                Background="Black"/>
+                Background="Black"
+                Click="NextWindowButton_Click"/>
     </Grid>
 </Window>
