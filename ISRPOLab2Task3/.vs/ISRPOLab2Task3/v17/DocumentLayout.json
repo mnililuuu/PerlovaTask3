@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\home\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0418\u0421\u0420\u041F\u041E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\PerlovaTask3\\ISRPOLab2Task3\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2CED778D-B362-4CE0-AD9C-B6670F31FA00}|ISRPOLab2Task3.csproj|c:\\users\\home\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0438\u0441\u0440\u043F\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\perlovatask3\\isrpolab2task3\\newwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2CED778D-B362-4CE0-AD9C-B6670F31FA00}|ISRPOLab2Task3.csproj|solutionrelative:newwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2CED778D-B362-4CE0-AD9C-B6670F31FA00}|ISRPOLab2Task3.csproj|c:\\users\\home\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0438\u0441\u0440\u043F\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\perlovatask3\\isrpolab2task3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{2CED778D-B362-4CE0-AD9C-B6670F31FA00}|ISRPOLab2Task3.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2CED778D-B362-4CE0-AD9C-B6670F31FA00}|ISRPOLab2Task3.csproj|c:\\users\\home\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0438\u0441\u0440\u043F\u043E\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\perlovatask3\\isrpolab2task3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2CED778D-B362-4CE0-AD9C-B6670F31FA00}|ISRPOLab2Task3.csproj|C:\\Users\\home\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0418\u0421\u0420\u041F\u041E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\PerlovaTask3\\ISRPOLab2Task3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2CED778D-B362-4CE0-AD9C-B6670F31FA00}|ISRPOLab2Task3.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -23,6 +27,18 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "NewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\home\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0418\u0421\u0420\u041F\u041E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\PerlovaTask3\\ISRPOLab2Task3\\NewWindow.xaml",
+              "RelativeDocumentMoniker": "NewWindow.xaml",
+              "ToolTip": "C:\\Users\\home\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0418\u0421\u0420\u041F\u041E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\PerlovaTask3\\ISRPOLab2Task3\\NewWindow.xaml",
+              "RelativeToolTip": "NewWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T17:23:41.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\home\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0418\u0421\u0420\u041F\u041E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\PerlovaTask3\\ISRPOLab2Task3\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -34,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\home\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0418\u0421\u0420\u041F\u041E\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u21163\\PerlovaTask3\\ISRPOLab2Task3\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
@@ -42,8 +58,7 @@
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-19T16:59:22.196Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-19T16:59:22.196Z"
             }
           ]
         }
