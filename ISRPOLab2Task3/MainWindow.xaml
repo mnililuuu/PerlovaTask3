@@ -7,6 +7,29 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" 
+                Width="200" 
+                Height="30"
+                BorderBrush="#FF5B5B5B"
+                BorderThickness="1"
+                Margin="20">
+            <TextBlock Text="Введите текст" 
+                       TextAlignment="Center" 
+                       VerticalAlignment="Center"
+                       Foreground="#FF5B5B5B"/>
+        </Border>
+
+        <Button Grid.Row="1"
+                Content="Нажми"
+                Width="200" 
+                Height="30"
+                Foreground="White"
+                FontWeight="Bold"
+                Background="Black"/>
     </Grid>
 </Window>
